@@ -1,5 +1,4 @@
-![](https://happyhindi.com/wp-content/uploads/2016/10/improve-communication-skills-hindi.jpg)
-
+![](http://www.wordsworthelt.com/blog/wp-content/uploads/2015/05/LSRW.jpg)
 Workplace communication refers to the exchange of information between individuals, processes and with management through both verbal and non-verbal techniques. It is an important aspect of every business which contributes immensely towards better functioning of the company. Workplace communication is not just transferring information randomly. It is a systematic process in which specific information is circulated within certified people or groups. There are two types of communication. The upward communication is represented in the form of feedbacks to the management. The downward communication refers to the management communication to workforce in the form of feedbacks and reports. The advantages of such a communication system are as follows.
 
 * It increases the productivity of the employees and the teams as a whole. A systematic lateral and work group communication substantiates the overall performance of the company. It has been observed that employees, who had substantial and clear communication with their reporting managers and seniors, displayed better productivity than others.
